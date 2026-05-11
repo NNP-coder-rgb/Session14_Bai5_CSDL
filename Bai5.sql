@@ -172,6 +172,8 @@ INSERT INTO Wallets (patient_id, balance, status) VALUES
 -- Cơ chế: Procedure phụ (Tìm giường) sẽ tìm một bed_id trống. Nếu tìm thấy, nó gán giá trị vào tham số OUT. 
 -- Nếu không thấy, nó trả về NULL. Procedure Master sẽ dựa vào giá trị này để quyết định tiếp tục COMMIT hay ROLLBACK.
 
+-- FLOWCHART: https://drive.google.com/file/d/1bm06-HbkPyKba9C9fXz0aTbKV0kxhRXV/view?usp=sharing
+
 DELIMITER //
 
 CREATE PROCEDURE sp_AutomatedAdmission(
